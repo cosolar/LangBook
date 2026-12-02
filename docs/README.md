@@ -2,7 +2,7 @@
 
 > **从入门到精通：大模型智能体与工作流开发实战**
 
-<div align="center"><img src="https://oss.towao.com/proxy/plain/img/2026/9bd776ccc5bebb79ffb47c07ca93c867.png" height="520" /></div>
+<div align="center"><img src="assets/cover.webp" width="880" alt="LangBook 封面" /></div>
 
 ---
 
