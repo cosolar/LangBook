@@ -77,11 +77,34 @@
 
 逐章目录（带每一章标题的完整清单）在 [docs/README.md](docs/README.md)。
 
+## 💻 配套代码示例
+
+光看代码和亲手跑一遍，理解程度差得很远。仓库里的 [`examples/`](examples/) 是**与正文逐章对应的 25 个完整示例**（约 2000 行），每个文件都能单独 `python` 跑起来，没有「此处省略」，没有跑不通的片段。
+
+| 目录                                                                  | 覆盖内容                                | 对应章节        |
+| ------------------------------------------------------------------- | ----------------------------------- | ----------- |
+| [`01_basics/`](examples/01_basics/)                                 | 第一次调用、提示词模板、结构化输出、流式与批量             | 05、06、10   |
+| [`02_core/`](examples/02_core/)                                     | 文档切分、RAG、记忆、LCEL、工具调用、回调统计          | 07–15       |
+| [`03_agents/`](examples/03_agents/)                                 | ReAct 智能体、主管 + 专家多智能体                | 16–18       |
+| [`04_langgraph/`](examples/04_langgraph/)                           | 状态图、条件路由、reducer、检查点、人工介入、map-reduce | 20–24       |
+| [`05_advanced/`](examples/05_advanced/)                             | 评估打分、成本核算、输入输出护栏                    | 19、29–31    |
+| [`06_projects/`](examples/06_projects/) · [`07_engineering/`](examples/07_engineering/) | 两个端到端项目 + FastAPI 服务与 Dockerfile    | 41、42、50、53 |
+
+```bash
+pip install -r examples/requirements.txt
+cp examples/.env.example examples/.env      # 填 key、base_url、model
+python examples/01_basics/01_hello_chat.py
+```
+
+没有 API Key 也能先看检索链路：`LANGBOOK_OFFLINE=1 python examples/02_core/02_rag_pipeline.py`。示例支持 OpenAI、DeepSeek、通义、Moonshot、本地 vLLM 等任意 OpenAI 兼容接口，换厂商只改 `.env`。
+
+不确定环境有没有配对？跑 `python examples/run_all.py`：不联网、不花 token，检查语法、`__main__` 守卫、依赖声明和硬编码密钥。完整说明见 [examples/README.md](examples/README.md)。
+
 ## 🚀 现在就想动手
 
 * **先看效果**：翻 [第 15 章](docs/02-LangChain核心基础/15-综合实战：构建第一个完整的RAG应用.md) 的完整 RAG，或 [第 41 章](docs/06-项目实战/41-实战一：企业知识库问答系统.md) 的企业知识库 —— 两章都是从头到尾可运行的。
 
-* **跑代码**：把仓库拉到本地，`pip install -r requirements.txt`（Python 3.13+，最低 3.11），模型密钥用环境变量传入，具体写法见第 03 章。
+* **跑代码**：把仓库拉到本地，`pip install -r requirements.txt`（Python 3.13+，最低 3.11），先跑 [`examples/`](examples/) 里对应章节的示例，比对着正文看更快；模型密钥用环境变量传入，具体写法见第 03 章。
 
 * **离线 / 手机读**：`docs/` 下就是纯 Markdown 正文，图片用相对路径引用。Typora、Obsidian、VS Code、微信读书导入都能直接读，不需要任何构建步骤；想发成网页，把根目录指向 `docs/`，MkDocs、VitePress、Docsify 都能用。
 

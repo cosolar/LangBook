@@ -27,6 +27,9 @@ dist/
 build/
 .egg/
 
+# 环境变量与密钥：examples/.env 只留在本地，模板 .env.example 才入库
+.env
+
 # Docsify
 node_modules/
 
