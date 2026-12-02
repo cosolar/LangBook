@@ -1,0 +1,42 @@
+# 全书统一依赖清单（事实基准：2026-12-01，PyPI 当日最新版本）
+# 安装方式：在项目根目录执行 `pip install -r requirements.txt`
+# 版本约束说明：下限对应 2026-12-01 实况，上限 `<2` 表示兼容同一主版本；
+# 小包之间的包间约束见前言 0.5 节与附录 C，请勿各自钉死旧版本号。
+
+# LangChain 主框架包：链、Agent、检索等高层功能
+langchain>=1.5,<2
+
+# LangChain 核心抽象层：Runnable 接口、消息类型、基类定义
+# langchain 1.5 要求 langchain-core >= 1.8.0
+langchain-core>=1.8,<2
+
+# OpenAI 专属集成包（Partner Package）
+# langchain-openai 1.8.5 要求 langchain-core >= 1.8.4、openai SDK >= 2.45
+langchain-openai>=1.8,<2
+
+# 社区集成包：第三方文档加载器、检索器、本地模型集成等长尾集成
+langchain-community>=0.4.2,<0.5
+
+# LangGraph 工作流引擎：图式编排、状态管理、循环与条件分支
+# langchain 1.5 要求 langgraph >= 1.2.12
+langgraph>=1.2.24,<2
+
+# LangGraph 检查点扩展：短期记忆与会话状态持久化
+# langgraph 1.2.24 要求 langgraph-checkpoint >= 4.3.0
+langgraph-checkpoint>=4.3,<5
+
+# 文本切分器：RAG 文档分块的基础组件
+langchain-text-splitters>=1.2,<2
+
+# 数据校验与结构化模型：v1 起全面使用 pydantic v2
+pydantic>=2.14,<3
+
+# ---- 历史 / 过渡方案（默认不安装）----
+# langchain-classic 仅在迁移或对照旧版代码时需要：Legacy Chain、Memory、
+# 旧 Retriever / Output Parser 等已移入该包。若示例明确标注"历史方案"，
+# 再单独安装：`pip install langchain-classic`。
+# langchain-classic>=1.0,<2
+
+# 可选：持久化检查点后端（按部署形态单独安装，默认不启用）
+# langgraph-checkpoint-sqlite      # SqliteSaver / AsyncSqliteSaver
+# langgraph-checkpoint-postgres    # AsyncPostgresSaver（另需 psycopg[binary]）
