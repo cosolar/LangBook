@@ -10,19 +10,22 @@
 > 一本写给中文开发者的 LangChain / LangGraph 系统性教程：从大模型应用的基本概念，一路讲到多智能体编排与生产环境落地。从基础到实战，构建生产级 LLM 应用。全书7 篇・56 章・附录 A–N，约 25 万字。
 
 <p align="center">
+<a href="https://docs.minims.cn/share/langbook"><img alt="在线阅读" src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-LangBook-2E75B6.svg"></a>
 <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg"></a>
 <a href="docs/README.md"><img alt="56 章" src="https://img.shields.io/badge/%E7%AB%A0%E8%8A%82-56%20%E7%AB%A0-2E75B6.svg"></a>
 <img alt="LangChain 1.5.2" src="https://img.shields.io/badge/LangChain-1.5.2-1C3C3C.svg">
 <img alt="LangGraph 1.2.24" src="https://img.shields.io/badge/LangGraph-1.2.24-1C3C3C.svg">
 </p>
 
-![LangBook 封面：LangChain 与 LangGraph 教程，从基础概念、Chain 链路、RAG 检索、Memory 记忆到 Agent 与状态图工作流的完整学习路径](docs/assets/cover.webp)
+![LangBook 封面：LangChain 与 LangGraph 教程，从基础概念、Chain 链路、RAG 检索、Memory 记忆到 Agent 与状态图工作流的完整学习路径](docs/assets/langbook-cover.webp)
 
 ## 💡 这本书为什么值得读
 
 讲 LangChain 的资料不缺，但大多卡在两个地方：官方文档是按 API 组织的，读完了仍然不知道怎么搭一个真实系统；网上教程多半停在 "跑通一个 demo"，一进入多轮对话、检索质量、状态管理、上线运维就断线了。
 
 这本书按 "一个人真的要把 LLM 应用做出来" 的顺序写：先建立全局概念地图，再逐个把组件拆开讲透，然后用 LCEL 把它们串成链，用 Agent 让模型自己做决策，用 LangGraph 把复杂流程画成可调试的状态图，最后用九个完整项目把这些零件组装成能上线的系统。
+
+🌐 国内访问：https://docs.minims.cn/share/langbook
 
 ## 🎯 学完你能做什么
 
