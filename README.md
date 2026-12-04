@@ -3,7 +3,7 @@
     <img src="docs/assets/logo.png" alt="logo" height="150">
 </p>
 
-<h1 align="center">📖 LangChain 与 LangGraph：原理、架构与高阶实践</h1>
+<h1 align="center">LangChain 与 LangGraph：原理、架构与高阶实践</h1>
 
 > **从入门到精通：大模型智能体与工作流开发实战**
 >
